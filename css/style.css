@@ -1,0 +1,28 @@
+.hero-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url('../work.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.portfolio-card {
+    transition: all 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    border-color: #2563eb;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.logo {
+    height: 100px;
+    width: 100px;
+    background-color: #2563eb;
+    background-size: cover;
+    border-radius: 50%;
+    background-image: url(Creativin.png);
+}

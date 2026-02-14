@@ -1,18 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="scroll-smooth" lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portofolio CodingCamp - Creativin</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandCharcoal: '#1a1a1a',
+                        brandEmerald: '#2563eb',
+                        brandDeepEmerald: '#1e40af'
+                    }
+                }
+            }
+        }
+    </script>
+
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <header></header>
 
-    <main></main>
+<body class="bg-white text-gray-900 font-sans">
 
-    <footer></footer>
+    <header
+        class="border-b py-4 px-6 md:px-12 flex justify-between items-center bg-white sticky top-0 z-50 border-gray-100 shadow-sm">
+        <div class="logo"></div>
+        <nav class="flex overflow-x-auto space-x-2 md:space-x-4 no-scrollbar">
+            <a class="px-3 py-2 md:px-6 hover:text-brandEmerald transition-colors whitespace-nowrap font-medium text-sm md:text-base"
+                href="#home-page">Home</a>
+            <a class="px-3 py-2 md:px-6 hover:text-brandEmerald transition-colors whitespace-nowrap font-medium text-sm md:text-base"
+                href="#our-profile-page">Profile</a>
+            <a class="px-3 py-2 md:px-6 hover:text-brandEmerald transition-colors whitespace-nowrap font-medium text-sm md:text-base"
+                href="#portfolio-page">Portfolio</a>
+            <a class="px-3 py-2 md:px-6 hover:text-brandEmerald transition-colors whitespace-nowrap font-medium text-sm md:text-base"
+                href="#message-us-page">Message</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-page" class="hero-bg min-h-screen md:min-h-[600px] flex items-center px-6 py-12 md:py-20">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div class="text-center md:text-left order-2 md:order-1">
+                    <p id="welcome-greeting"
+                        class="text-brandEmerald font-bold uppercase mb-4 text-xs tracking-widest bg-white/10 inline-block px-4 py-1 rounded-full backdrop-blur-sm">
+                    </p>
+                    <h1 class="text-3xl md:text-7xl font-extrabold mb-6 tracking-tight text-white leading-tight"
+                        id="welcome-speech">Welcome to Creativin Website</h1>
+                    <p class="text-base md:text-2xl mb-10 text-white/90 max-w-2xl mx-auto md:mx-0 font-light">We craft
+                        high-impact posters that capture attention and tell your story.</p>
+
+                </div>
+                <div class="order-1 md:order-2">
+                    <div class="relative max-w-sm mx-auto md:max-w-none">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="our-profile-page" class="py-20 px-6 md:px-12 bg-white">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-brandEmerald font-bold tracking-widest uppercase text-xs">Who We Are</span>
+                    <h2 class="text-3xl font-bold mt-2 mb-6 text-gray-900">Crafting Visual Impacts Through Design</h2>
+                    <p class="text-gray-600 leading-relaxed mb-8">At Creativin, we specialize in high-impact designs
+                        that blend creativity with strategic communication.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="border-l-4 border-brandEmerald pl-4">
+                            <h4 class="font-bold text-gray-900 mb-1">Our Vision</h4>
+                            <p class="text-sm text-gray-500">To be the global leader in visual communication.</p>
+                        </div>
+                        <div class="border-l-4 border-brandEmerald pl-4">
+                            <h4 class="font-bold text-gray-900 mb-1">Our Mission</h4>
+                            <p class="text-sm text-gray-500">To empower brands through innovative designs.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="team.jpg" alt="Team" class="rounded-lg shadow-md w-full">
+
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio-page" class="py-20 px-6 bg-gray-50">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-center text-3xl font-bold mb-12">Our Portfolio</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                    <div class="portfolio-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <img src="vacation.jpg" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-brandEmerald uppercase">Promotion</span>
+                            <h3 class="font-bold text-lg mt-2">Vacation Promotion Poster</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <img src="party.jpg" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-brandEmerald uppercase">Events</span>
+                            <h3 class="font-bold text-lg mt-2">Music Festival Poster</h3>
+                        </div>
+                    </div>
+                    <div class="portfolio-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                        <img src="travel.jpg" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-brandEmerald uppercase">Promotion</span>
+                            <h3 class="font-bold text-lg mt-2">Travel Promotion Poster</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="message-us-page" class="py-20 px-6 md:px-12 bg-white">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+                <form id="contact-form" class="space-y-4">
+                    <h2 class="text-3xl font-bold mb-6">Message Us</h2>
+                    <input type="text" name="name" placeholder="Full Name"
+                        class="w-full p-3 border rounded-lg bg-gray-50 focus:ring-2 focus:ring-brandEmerald outline-none">
+                    <input type="date" name="dob"
+                        class="w-full p-3 border rounded-lg bg-gray-50 focus:ring-2 focus:ring-brandEmerald outline-none">
+                    <div class="flex gap-4">
+                        <label><input type="radio" name="gender" value="Laki-Laki" checked> Male</label>
+                        <label><input type="radio" name="gender" value="Perempuan"> Female</label>
+                    </div>
+                    <textarea name="message" rows="4" placeholder="Your Message"
+                        class="w-full p-3 border rounded-lg bg-gray-50 focus:ring-2 focus:ring-brandEmerald outline-none"></textarea>
+                    <button type="submit"
+                        class="w-full bg-brandEmerald text-white font-bold py-3 rounded-lg hover:bg-brandDeepEmerald transition-colors">Send
+                        Message</button>
+                </form>
+                <div class="bg-brandCharcoal text-white p-8 rounded-2xl shadow-xl h-fit">
+                    <p class="text-sm opacity-70 mb-4">Current time: <span id="current-time"></span></p>
+                    <div class="space-y-2 border-t border-white/10 pt-4">
+                        <p><strong>Nama:</strong> <span id="out-name">---</span></p>
+                        <p><strong>Tgl Lahir:</strong> <span id="out-dob">---</span></p>
+                        <p><strong>Gender:</strong> <span id="out-gender">---</span></p>
+                        <p><strong>Pesan:</strong> <span id="out-message"
+                                class="block mt-1 italic opacity-80">---</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 bg-gray-50 border-t text-center text-gray-500 text-sm">
+        <p>© 2026 Creativin Company. All rights reserved.</p>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
+
 </html>
